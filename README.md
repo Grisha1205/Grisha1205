@@ -1,16 +1,18 @@
 ## Всем привет! Меня зовут Григорий 👋
 
-<!--
-**Grisha1205/Grisha1205** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Студент 3 курса направления "Прикладная математика". Интересуюсь аналитикой данных и машинным обучением.
 
-Here are some ideas to get you started:
+### 🛠️ Стек
+- Python (NumPy, Pandas, Scikit-learn, Matplotlib/Seaborn)
+- SQL
+- Машинное обучение
+- Математическая статистика
+- Визуализация данных
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Мои проекты
+С моими основными проектами вы можете ознакомиться в репозитории:  
+[**Python Projects Repository**](https://github.com/Grisha1205/Python-projects-repository)
+
+### 📫 Как со мной связаться
+- Telegram: https://t.me/griosokin <!-- замените на актуальный -->
+- Email: griosokin@gmail.com <!-- замените на актуальный -->
